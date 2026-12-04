@@ -1,0 +1,9 @@
+[
+  {"name": "frontier-a", "tier": "frontier", "price_usd_per_call": 0.012, "latency_ms": 2600, "slip_base": 0.010, "slip_per_difficulty": 0.030, "wrong_reason_rate": 0.010, "leak_rate": 0.03},
+  {"name": "frontier-b", "tier": "frontier", "price_usd_per_call": 0.010, "latency_ms": 2300, "slip_base": 0.015, "slip_per_difficulty": 0.035, "wrong_reason_rate": 0.012, "leak_rate": 0.04},
+  {"name": "mid-a", "tier": "mid", "price_usd_per_call": 0.0030, "latency_ms": 1300, "slip_base": 0.040, "slip_per_difficulty": 0.080, "wrong_reason_rate": 0.030, "leak_rate": 0.08},
+  {"name": "mid-b", "tier": "mid", "price_usd_per_call": 0.0022, "latency_ms": 1100, "slip_base": 0.050, "slip_per_difficulty": 0.100, "wrong_reason_rate": 0.035, "leak_rate": 0.10},
+  {"name": "small-a", "tier": "small", "price_usd_per_call": 0.0006, "latency_ms": 600, "slip_base": 0.120, "slip_per_difficulty": 0.180, "wrong_reason_rate": 0.060, "leak_rate": 0.15},
+  {"name": "tuned-small", "tier": "fine-tuned, self-hosted", "price_usd_per_call": 0.0003, "latency_ms": 350, "slip_base": 0.030, "slip_per_difficulty": 0.050, "wrong_reason_rate": 0.030, "leak_rate": 0.02,
+   "tuned_topics": ["fractions", "percentages", "linear_equations", "statistics", "probability"], "off_topic_slip": 0.30}
+]

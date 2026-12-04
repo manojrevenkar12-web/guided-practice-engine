@@ -1,0 +1,1083 @@
+{
+ "set": "dev",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "students_per_seed": 1500,
+ "designs": [
+  "status_quo",
+  "guided",
+  "guided_no_check",
+  "weakest_first"
+ ],
+ "labels": {
+  "status_quo": "Generic quiz: random course topic, fixed difficulty, one mid model, unchecked",
+  "guided": "Guided practice: exam planner, mastery tracing, routed models, checked steps, Socratic guard",
+  "guided_no_check": "Guided practice without the step checker",
+  "weakest_first": "Guided practice that drills the weakest topic, ignoring the exam"
+ },
+ "summary": {
+  "status_quo": {
+   "students": 1500,
+   "exam_score": 55.653503245437435,
+   "gain": 18.099787364838548,
+   "d7_retention": 0.848,
+   "w3_retention": 0.8154666666666667,
+   "sessions_per_student": 16.223733333333332,
+   "churned": 0.23533333333333334,
+   "accuracy": 0.7231838884795249,
+   "help_per_session": 3.1320015577646907,
+   "wrong_solutions_per_1k_help": 86.80578221444685,
+   "wrong_reason_per_1k_help": 8.268599641615516,
+   "leaks_per_1k_help": 47.05857844628574,
+   "leaks_blocked": 0,
+   "cost_per_1k_help_usd": 3.0000000000000018,
+   "cost_per_student_usd": 0.15243920000000008,
+   "calls_per_help": 1.0,
+   "fallback_share": 0.0,
+   "latency_ms_per_help": 1238.885980461838,
+   "help_used": 76219.6,
+   "sessions": 24335.6,
+   "label": "Generic quiz: random course topic, fixed difficulty, one mid model, unchecked",
+   "by_course": {
+    "foundation": 58.61993954651701,
+    "higher": 54.21725490442511,
+    "advanced": 50.43368624262371
+   }
+  },
+  "guided": {
+   "students": 1500,
+   "exam_score": 57.280674224254724,
+   "gain": 19.72695834365584,
+   "d7_retention": 0.8508,
+   "w3_retention": 0.8148,
+   "sessions_per_student": 16.733866666666668,
+   "churned": 0.23306666666666667,
+   "accuracy": 0.6988051735079897,
+   "help_per_session": 3.6189599228142177,
+   "wrong_solutions_per_1k_help": 0.03283419413781515,
+   "wrong_reason_per_1k_help": 12.057503909423845,
+   "leaks_per_1k_help": 0.0,
+   "leaks_blocked": 2650.2,
+   "cost_per_1k_help_usd": 1.3676884821150612,
+   "cost_per_student_usd": 0.08280839999999995,
+   "calls_per_help": 1.0938270690468175,
+   "fallback_share": 0.00029086393965185284,
+   "latency_ms_per_help": 771.9836835223069,
+   "help_used": 90845.4,
+   "sessions": 25100.8,
+   "label": "Guided practice: exam planner, mastery tracing, routed models, checked steps, Socratic guard",
+   "by_course": {
+    "foundation": 62.04308765916839,
+    "higher": 54.584691123797796,
+    "advanced": 49.97165414621162
+   }
+  },
+  "guided_no_check": {
+   "students": 1500,
+   "exam_score": 54.80183626490906,
+   "gain": 17.24812038431018,
+   "d7_retention": 0.8469333333333333,
+   "w3_retention": 0.8089333333333334,
+   "sessions_per_student": 16.026,
+   "churned": 0.23973333333333333,
+   "accuracy": 0.6977165036363788,
+   "help_per_session": 3.6233424780977415,
+   "wrong_solutions_per_1k_help": 62.444773221729584,
+   "wrong_reason_per_1k_help": 11.019154819047873,
+   "leaks_per_1k_help": 0.0,
+   "leaks_blocked": 2528.8,
+   "cost_per_1k_help_usd": 1.1423867530115863,
+   "cost_per_student_usd": 0.0663184933333333,
+   "calls_per_help": 1.0,
+   "fallback_share": 0.0,
+   "latency_ms_per_help": 682.4729185650375,
+   "help_used": 87106.8,
+   "sessions": 24039,
+   "label": "Guided practice without the step checker",
+   "by_course": {
+    "foundation": 60.032482759058986,
+    "higher": 51.95092468738864,
+    "advanced": 46.49535668803316
+   }
+  },
+  "weakest_first": {
+   "students": 1500,
+   "exam_score": 55.85868395125139,
+   "gain": 18.304968070652514,
+   "d7_retention": 0.8514666666666667,
+   "w3_retention": 0.8141333333333333,
+   "sessions_per_student": 16.582533333333334,
+   "churned": 0.2344,
+   "accuracy": 0.7064366750349775,
+   "help_per_session": 3.5919692637224068,
+   "wrong_solutions_per_1k_help": 0.08307588496520917,
+   "wrong_reason_per_1k_help": 11.960714295832663,
+   "leaks_per_1k_help": 0.0,
+   "leaks_blocked": 2479.6,
+   "cost_per_1k_help_usd": 1.2567644911571314,
+   "cost_per_student_usd": 0.0748448533333333,
+   "calls_per_help": 1.0905712492972033,
+   "fallback_share": 0.00025784887010844116,
+   "latency_ms_per_help": 729.4020366227498,
+   "help_used": 89354.2,
+   "sessions": 24873.8,
+   "label": "Guided practice that drills the weakest topic, ignoring the exam",
+   "by_course": {
+    "foundation": 61.06491448294288,
+    "higher": 52.69290213502166,
+    "advanced": 48.46644629274286
+   }
+  }
+ },
+ "per_seed": {
+  "status_quo": [
+   {
+    "seed": 1,
+    "students": 1500,
+    "exam_score": 55.53045313965063,
+    "gain": 17.90367548276796,
+    "d7_retention": 0.8466666666666667,
+    "w3_retention": 0.812,
+    "sessions_per_student": 16.144,
+    "churned": 0.22933333333333333,
+    "accuracy": 0.7253775102710464,
+    "help_per_session": 3.101090188305253,
+    "wrong_solutions_per_1k_help": 86.72898689677213,
+    "wrong_reason_per_1k_help": 7.989773090444231,
+    "leaks_per_1k_help": 46.66027484819431,
+    "leaks_blocked": 0,
+    "cost_per_1k_help_usd": 3.0000000000000013,
+    "cost_per_student_usd": 0.15019200000000008,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 1238.9516594096183,
+    "help_used": 75096,
+    "sessions": 24216
+   },
+   {
+    "seed": 2,
+    "students": 1500,
+    "exam_score": 55.62291760523559,
+    "gain": 18.24178291591963,
+    "d7_retention": 0.8573333333333333,
+    "w3_retention": 0.8173333333333334,
+    "sessions_per_student": 16.154666666666667,
+    "churned": 0.22,
+    "accuracy": 0.7207652342263877,
+    "help_per_session": 3.15343347639485,
+    "wrong_solutions_per_1k_help": 88.46546444368833,
+    "wrong_reason_per_1k_help": 8.414688407883371,
+    "leaks_per_1k_help": 46.41819561860392,
+    "leaks_blocked": 0,
+    "cost_per_1k_help_usd": 3.0000000000000018,
+    "cost_per_student_usd": 0.15282800000000007,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 1240.1949478390459,
+    "help_used": 76414,
+    "sessions": 24232
+   },
+   {
+    "seed": 3,
+    "students": 1500,
+    "exam_score": 55.526288638533686,
+    "gain": 18.458913947852704,
+    "d7_retention": 0.8553333333333333,
+    "w3_retention": 0.8166666666666667,
+    "sessions_per_student": 16.174,
+    "churned": 0.24466666666666667,
+    "accuracy": 0.7191734560974474,
+    "help_per_session": 3.1182968550348296,
+    "wrong_solutions_per_1k_help": 87.88812076189973,
+    "wrong_reason_per_1k_help": 7.772328922845095,
+    "leaks_per_1k_help": 47.21557638163721,
+    "leaks_blocked": 0,
+    "cost_per_1k_help_usd": 3.0000000000000018,
+    "cost_per_student_usd": 0.1513060000000001,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 1238.8216168307047,
+    "help_used": 75653,
+    "sessions": 24261
+   },
+   {
+    "seed": 4,
+    "students": 1500,
+    "exam_score": 55.59338077741628,
+    "gain": 18.015586363713055,
+    "d7_retention": 0.8353333333333334,
+    "w3_retention": 0.8246666666666667,
+    "sessions_per_student": 16.355333333333334,
+    "churned": 0.24133333333333334,
+    "accuracy": 0.7219808900429797,
+    "help_per_session": 3.106101985081319,
+    "wrong_solutions_per_1k_help": 85.02401511771345,
+    "wrong_reason_per_1k_help": 8.739928085877011,
+    "leaks_per_1k_help": 46.73105692763969,
+    "leaks_blocked": 0,
+    "cost_per_1k_help_usd": 3.0000000000000018,
+    "cost_per_student_usd": 0.1524040000000001,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 1239.0353931761383,
+    "help_used": 76202,
+    "sessions": 24533
+   },
+   {
+    "seed": 5,
+    "students": 1500,
+    "exam_score": 55.99447606635097,
+    "gain": 17.878978113939397,
+    "d7_retention": 0.8453333333333334,
+    "w3_retention": 0.8066666666666666,
+    "sessions_per_student": 16.290666666666667,
+    "churned": 0.24133333333333334,
+    "accuracy": 0.7286223517597633,
+    "help_per_session": 3.1810852840072026,
+    "wrong_solutions_per_1k_help": 85.9223238521606,
+    "wrong_reason_per_1k_help": 8.426279701027877,
+    "leaks_per_1k_help": 48.26778845535358,
+    "leaks_blocked": 0,
+    "cost_per_1k_help_usd": 3.0000000000000013,
+    "cost_per_student_usd": 0.15546600000000008,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 1237.426285053683,
+    "help_used": 77733,
+    "sessions": 24436
+   }
+  ],
+  "guided": [
+   {
+    "seed": 1,
+    "students": 1500,
+    "exam_score": 57.63883504645377,
+    "gain": 20.012057389571094,
+    "d7_retention": 0.8446666666666667,
+    "w3_retention": 0.812,
+    "sessions_per_student": 16.920666666666666,
+    "churned": 0.23066666666666666,
+    "accuracy": 0.698618418922438,
+    "help_per_session": 3.5962334029392067,
+    "wrong_solutions_per_1k_help": 0.054778912309917174,
+    "wrong_reason_per_1k_help": 11.602173627240457,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2651,
+    "cost_per_1k_help_usd": 1.3570675752662247,
+    "cost_per_student_usd": 0.08257846666666661,
+    "calls_per_help": 1.0935623822253386,
+    "fallback_share": 0.00032867347385950304,
+    "latency_ms_per_help": 767.3127180798282,
+    "help_used": 91276,
+    "sessions": 25381
+   },
+   {
+    "seed": 2,
+    "students": 1500,
+    "exam_score": 56.401892847101074,
+    "gain": 19.020758157785107,
+    "d7_retention": 0.8553333333333333,
+    "w3_retention": 0.816,
+    "sessions_per_student": 16.53,
+    "churned": 0.22866666666666666,
+    "accuracy": 0.700653663510332,
+    "help_per_session": 3.592982456140351,
+    "wrong_solutions_per_1k_help": 0.02244971264367816,
+    "wrong_reason_per_1k_help": 12.549389367816092,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2600,
+    "cost_per_1k_help_usd": 1.3928475215517235,
+    "cost_per_student_usd": 0.08272399999999996,
+    "calls_per_help": 1.0951306573275863,
+    "fallback_share": 0.0003479705459770115,
+    "latency_ms_per_help": 782.1537408525318,
+    "help_used": 89088,
+    "sessions": 24795
+   },
+   {
+    "seed": 3,
+    "students": 1500,
+    "exam_score": 56.99997926034791,
+    "gain": 19.932604569666925,
+    "d7_retention": 0.856,
+    "w3_retention": 0.8146666666666667,
+    "sessions_per_student": 16.442,
+    "churned": 0.24666666666666667,
+    "accuracy": 0.6980994078504084,
+    "help_per_session": 3.60925272675668,
+    "wrong_solutions_per_1k_help": 0.02246812334999719,
+    "wrong_reason_per_1k_help": 12.267595349098466,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2648,
+    "cost_per_1k_help_usd": 1.3817536370274666,
+    "cost_per_student_usd": 0.08199786666666663,
+    "calls_per_help": 1.0944672246250633,
+    "fallback_share": 0.0002696174801999663,
+    "latency_ms_per_help": 778.5515124886001,
+    "help_used": 89015,
+    "sessions": 24663
+   },
+   {
+    "seed": 4,
+    "students": 1500,
+    "exam_score": 57.190953903756714,
+    "gain": 19.613159490053494,
+    "d7_retention": 0.842,
+    "w3_retention": 0.8166666666666667,
+    "sessions_per_student": 16.818,
+    "churned": 0.23,
+    "accuracy": 0.7003304584003048,
+    "help_per_session": 3.5832639632140166,
+    "wrong_solutions_per_1k_help": 0.02212511753968693,
+    "wrong_reason_per_1k_help": 11.9365009126611,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2656,
+    "cost_per_1k_help_usd": 1.3677659162564293,
+    "cost_per_student_usd": 0.08242613333333329,
+    "calls_per_help": 1.0921400519940263,
+    "fallback_share": 0.00024337629293655623,
+    "latency_ms_per_help": 771.4483078663433,
+    "help_used": 90395,
+    "sessions": 25227
+   },
+   {
+    "seed": 5,
+    "students": 1500,
+    "exam_score": 58.171710063614164,
+    "gain": 20.05621211120259,
+    "d7_retention": 0.856,
+    "w3_retention": 0.8146666666666667,
+    "sessions_per_student": 16.958666666666666,
+    "churned": 0.22933333333333333,
+    "accuracy": 0.6963239188564649,
+    "help_per_session": 3.713067065020835,
+    "wrong_solutions_per_1k_help": 0.04234910484579632,
+    "wrong_reason_per_1k_help": 11.931860290303113,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2696,
+    "cost_per_1k_help_usd": 1.3390077604734623,
+    "cost_per_student_usd": 0.08431553333333328,
+    "calls_per_help": 1.0938350290620733,
+    "fallback_share": 0.000264681905286227,
+    "latency_ms_per_help": 760.4521383242311,
+    "help_used": 94453,
+    "sessions": 25438
+   }
+  ],
+  "guided_no_check": [
+   {
+    "seed": 1,
+    "students": 1500,
+    "exam_score": 55.217706565032344,
+    "gain": 17.590928908149664,
+    "d7_retention": 0.8426666666666667,
+    "w3_retention": 0.8133333333333334,
+    "sessions_per_student": 16.295333333333332,
+    "churned": 0.22933333333333333,
+    "accuracy": 0.6973105681896775,
+    "help_per_session": 3.6037720410751546,
+    "wrong_solutions_per_1k_help": 62.42691884159978,
+    "wrong_reason_per_1k_help": 11.102659870355444,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2528,
+    "cost_per_1k_help_usd": 1.1312702214855763,
+    "cost_per_student_usd": 0.06643346666666664,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 677.8221359749518,
+    "help_used": 88087,
+    "sessions": 24443
+   },
+   {
+    "seed": 2,
+    "students": 1500,
+    "exam_score": 53.933579854326794,
+    "gain": 16.55244516501083,
+    "d7_retention": 0.854,
+    "w3_retention": 0.8086666666666666,
+    "sessions_per_student": 15.828666666666667,
+    "churned": 0.23866666666666667,
+    "accuracy": 0.7002011461376252,
+    "help_per_session": 3.6043465442446196,
+    "wrong_solutions_per_1k_help": 63.21718198602444,
+    "wrong_reason_per_1k_help": 11.346374068101614,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2476,
+    "cost_per_1k_help_usd": 1.1659877538619734,
+    "cost_per_student_usd": 0.0665219333333333,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 691.8226446472756,
+    "help_used": 85578,
+    "sessions": 23743
+   },
+   {
+    "seed": 3,
+    "students": 1500,
+    "exam_score": 54.537012158289116,
+    "gain": 17.46963746760813,
+    "d7_retention": 0.85,
+    "w3_retention": 0.808,
+    "sessions_per_student": 15.778,
+    "churned": 0.25333333333333335,
+    "accuracy": 0.696149391221885,
+    "help_per_session": 3.6142730384079096,
+    "wrong_solutions_per_1k_help": 63.959129753679605,
+    "wrong_reason_per_1k_help": 11.386618969125195,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2496,
+    "cost_per_1k_help_usd": 1.1531886040285713,
+    "cost_per_student_usd": 0.06576173333333331,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 687.1566199448202,
+    "help_used": 85539,
+    "sessions": 23667
+   },
+   {
+    "seed": 4,
+    "students": 1500,
+    "exam_score": 54.636987364085684,
+    "gain": 17.059192950382467,
+    "d7_retention": 0.8346666666666667,
+    "w3_retention": 0.806,
+    "sessions_per_student": 16.016666666666666,
+    "churned": 0.24,
+    "accuracy": 0.6990297555368254,
+    "help_per_session": 3.5821852237252862,
+    "wrong_solutions_per_1k_help": 60.560990913527455,
+    "wrong_reason_per_1k_help": 10.724826288024913,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2579,
+    "cost_per_1k_help_usd": 1.1476284539053234,
+    "cost_per_student_usd": 0.06584479999999997,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 684.7848366215741,
+    "help_used": 86062,
+    "sessions": 24025
+   },
+   {
+    "seed": 5,
+    "students": 1500,
+    "exam_score": 55.68389538281137,
+    "gain": 17.568397430399802,
+    "d7_retention": 0.8533333333333334,
+    "w3_retention": 0.8086666666666666,
+    "sessions_per_student": 16.211333333333332,
+    "churned": 0.23733333333333334,
+    "accuracy": 0.6958916570958811,
+    "help_per_session": 3.7121355430357363,
+    "wrong_solutions_per_1k_help": 62.05964461381664,
+    "wrong_reason_per_1k_help": 10.535294899632206,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2565,
+    "cost_per_1k_help_usd": 1.1138587317764872,
+    "cost_per_student_usd": 0.0670305333333333,
+    "calls_per_help": 1.0,
+    "fallback_share": 0.0,
+    "latency_ms_per_help": 670.7783556365655,
+    "help_used": 90268,
+    "sessions": 24317
+   }
+  ],
+  "weakest_first": [
+   {
+    "seed": 1,
+    "students": 1500,
+    "exam_score": 56.090041235359145,
+    "gain": 18.46326357847647,
+    "d7_retention": 0.8473333333333334,
+    "w3_retention": 0.8126666666666666,
+    "sessions_per_student": 16.728,
+    "churned": 0.23133333333333334,
+    "accuracy": 0.7096552096544412,
+    "help_per_session": 3.5665152239757694,
+    "wrong_solutions_per_1k_help": 0.022348616061950363,
+    "wrong_reason_per_1k_help": 12.224692985886849,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2479,
+    "cost_per_1k_help_usd": 1.2403906538087623,
+    "cost_per_student_usd": 0.0740025333333333,
+    "calls_per_help": 1.090131968577846,
+    "fallback_share": 0.0002570090847124292,
+    "latency_ms_per_help": 722.9247237996071,
+    "help_used": 89491,
+    "sessions": 25092
+   },
+   {
+    "seed": 2,
+    "students": 1500,
+    "exam_score": 54.92888339982452,
+    "gain": 17.54774871050856,
+    "d7_retention": 0.8526666666666667,
+    "w3_retention": 0.8166666666666667,
+    "sessions_per_student": 16.348666666666666,
+    "churned": 0.22733333333333333,
+    "accuracy": 0.70867414824476,
+    "help_per_session": 3.558577661786894,
+    "wrong_solutions_per_1k_help": 0.09167268268646797,
+    "wrong_reason_per_1k_help": 12.307057650658324,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2473,
+    "cost_per_1k_help_usd": 1.2762201061111296,
+    "cost_per_student_usd": 0.0742479333333333,
+    "calls_per_help": 1.0895871291553507,
+    "fallback_share": 0.00021772262138036142,
+    "latency_ms_per_help": 736.9367747309379,
+    "help_used": 87267,
+    "sessions": 24523
+   },
+   {
+    "seed": 3,
+    "students": 1500,
+    "exam_score": 55.6747119435949,
+    "gain": 18.607337252913915,
+    "d7_retention": 0.8586666666666667,
+    "w3_retention": 0.8106666666666666,
+    "sessions_per_student": 16.28933333333333,
+    "churned": 0.25066666666666665,
+    "accuracy": 0.7052156516599006,
+    "help_per_session": 3.5813620365065075,
+    "wrong_solutions_per_1k_help": 0.1371318865919298,
+    "wrong_reason_per_1k_help": 11.54193378815409,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2404,
+    "cost_per_1k_help_usd": 1.2751539876809848,
+    "cost_per_student_usd": 0.07438993333333328,
+    "calls_per_help": 1.0909755790965294,
+    "fallback_share": 0.00036568503091181275,
+    "latency_ms_per_help": 737.0070159875203,
+    "help_used": 87507,
+    "sessions": 24434
+   },
+   {
+    "seed": 4,
+    "students": 1500,
+    "exam_score": 55.741396651460455,
+    "gain": 18.163602237757235,
+    "d7_retention": 0.842,
+    "w3_retention": 0.816,
+    "sessions_per_student": 16.712,
+    "churned": 0.23,
+    "accuracy": 0.7051158275688084,
+    "help_per_session": 3.568693154619435,
+    "wrong_solutions_per_1k_help": 0.0782472613458529,
+    "wrong_reason_per_1k_help": 11.983009166107758,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2505,
+    "cost_per_1k_help_usd": 1.2549362843729033,
+    "cost_per_student_usd": 0.07484439999999996,
+    "calls_per_help": 1.0901855577911916,
+    "fallback_share": 0.0002123854236530293,
+    "latency_ms_per_help": 728.8324605444848,
+    "help_used": 89460,
+    "sessions": 25068
+   },
+   {
+    "seed": 5,
+    "students": 1500,
+    "exam_score": 56.85838652601796,
+    "gain": 18.742888573606386,
+    "d7_retention": 0.8566666666666667,
+    "w3_retention": 0.8146666666666667,
+    "sessions_per_student": 16.834666666666667,
+    "churned": 0.23266666666666666,
+    "accuracy": 0.7035225380469772,
+    "help_per_session": 3.684698241723428,
+    "wrong_solutions_per_1k_help": 0.08597897813984481,
+    "wrong_reason_per_1k_help": 11.746877888356297,
+    "leaks_per_1k_help": 0.0,
+    "leaks_blocked": 2537,
+    "cost_per_1k_help_usd": 1.2371214238118773,
+    "cost_per_student_usd": 0.07673946666666662,
+    "calls_per_help": 1.091976011865099,
+    "fallback_share": 0.00023644218988457322,
+    "latency_ms_per_help": 721.3092080511991,
+    "help_used": 93046,
+    "sessions": 25252
+   }
+  ]
+ },
+ "ab": {
+  "per_seed": [
+   {
+    "seed": 1,
+    "exam_score": {
+     "treatment": 57.935731121736076,
+     "control": 55.39314349553507,
+     "diff": 2.0370958481840375,
+     "ci": [
+      0.4853207332432412,
+      3.588870963124834
+     ],
+     "p": 0.01011843646556021,
+     "se": 0.7910968417162211,
+     "se_without_cuped": 0.9620286715815196,
+     "variance_reduction": 0.32378738233584803,
+     "n_t": 740,
+     "n_c": 760
+    },
+    "sessions": {
+     "treatment": 16.913513513513514,
+     "control": 16.11578947368421,
+     "diff": 0.7487428573647676,
+     "ci": [
+      -0.10210031262863384,
+      1.599586027358169
+     ],
+     "p": 0.0845239234076458,
+     "se": 0.4337608833244358,
+     "se_without_cuped": 0.534437959375485,
+     "variance_reduction": 0.3412719224634674,
+     "n_t": 740,
+     "n_c": 760
+    },
+    "d7_retention": {
+     "treatment": 0.845945945945946,
+     "control": 0.843421052631579,
+     "diff": 0.0018464037124994448,
+     "ci": [
+      -0.03387241434238926,
+      0.03756522176738815
+     ],
+     "p": 0.9192482182044208,
+     "se": 0.018209496905185814,
+     "se_without_cuped": 0.018717452183616732,
+     "variance_reduction": 0.05353963925696581,
+     "n_t": 740,
+     "n_c": 760
+    },
+    "w3_retention": {
+     "treatment": 0.822972972972973,
+     "control": 0.8065789473684211,
+     "diff": 0.015896427969777527,
+     "ci": [
+      -0.022967907808390156,
+      0.05476076374794521
+     ],
+     "p": 0.4224953406853351,
+     "se": 0.01981308566781611,
+     "se_without_cuped": 0.020067102906030074,
+     "variance_reduction": 0.02515654747109708,
+     "n_t": 740,
+     "n_c": 760
+    },
+    "students_per_arm_for_1pt_score": 3663,
+    "students_per_arm_for_1pt_score_without_cuped": 5416
+   },
+   {
+    "seed": 2,
+    "exam_score": {
+     "treatment": 56.562189355530585,
+     "control": 55.32631621511827,
+     "diff": 1.6141942575084371,
+     "ci": [
+      0.09998214346758516,
+      3.128406371549289
+     ],
+     "p": 0.03669006943347064,
+     "se": 0.77194717815272,
+     "se_without_cuped": 0.951125384080245,
+     "variance_reduction": 0.3412818605272643,
+     "n_t": 771,
+     "n_c": 729
+    },
+    "sessions": {
+     "treatment": 16.438391699092087,
+     "control": 15.92318244170096,
+     "diff": 0.9189373025496597,
+     "ci": [
+      0.09827073360114857,
+      1.7396038714981708
+     ],
+     "p": 0.02821362640009628,
+     "se": 0.4183768153944291,
+     "se_without_cuped": 0.5255489349514664,
+     "variance_reduction": 0.36626324017929224,
+     "n_t": 771,
+     "n_c": 729
+    },
+    "d7_retention": {
+     "treatment": 0.8508430609597925,
+     "control": 0.8614540466392319,
+     "diff": -0.004858641570285593,
+     "ci": [
+      -0.03931021259520409,
+      0.029592929454632905
+     ],
+     "p": 0.7820996081329952,
+     "se": 0.0175634528273866,
+     "se_without_cuped": 0.018131759886008833,
+     "variance_reduction": 0.061703969854023266,
+     "n_t": 771,
+     "n_c": 729
+    },
+    "w3_retention": {
+     "treatment": 0.8249027237354085,
+     "control": 0.8079561042524005,
+     "diff": 0.021082904740132302,
+     "ci": [
+      -0.017654873775587998,
+      0.0598206832558526
+     ],
+     "p": 0.28588819121748954,
+     "se": 0.019748566621432127,
+     "se_without_cuped": 0.020017945575055325,
+     "variance_reduction": 0.026732658795641906,
+     "n_t": 771,
+     "n_c": 729
+    },
+    "students_per_arm_for_1pt_score": 3578,
+    "students_per_arm_for_1pt_score_without_cuped": 5438
+   },
+   {
+    "seed": 3,
+    "exam_score": {
+     "treatment": 57.62025405171456,
+     "control": 55.31866235671771,
+     "diff": 1.77191628602759,
+     "ci": [
+      0.20649404306658137,
+      3.3373385289885986
+     ],
+     "p": 0.026547862061169214,
+     "se": 0.7980541641860422,
+     "se_without_cuped": 0.9722775360806362,
+     "variance_reduction": 0.3262725651342504,
+     "n_t": 772,
+     "n_c": 728
+    },
+    "sessions": {
+     "treatment": 16.50518134715026,
+     "control": 16.27747252747253,
+     "diff": -0.11727929853125119,
+     "ci": [
+      -0.9513557675085204,
+      0.716797170446018
+     ],
+     "p": 0.7827297938548281,
+     "se": 0.4252131987455602,
+     "se_without_cuped": 0.5319451803255008,
+     "variance_reduction": 0.36103110573563424,
+     "n_t": 772,
+     "n_c": 728
+    },
+    "d7_retention": {
+     "treatment": 0.8432642487046632,
+     "control": 0.8667582417582418,
+     "diff": -0.028073617457104683,
+     "ci": [
+      -0.06272635864405188,
+      0.006579123729842519
+     ],
+     "p": 0.11224165948145126,
+     "se": 0.017666009620762244,
+     "se_without_cuped": 0.01817367277097732,
+     "variance_reduction": 0.0550876675778561,
+     "n_t": 772,
+     "n_c": 728
+    },
+    "w3_retention": {
+     "treatment": 0.8186528497409327,
+     "control": 0.8118131868131868,
+     "diff": 0.003207217377505178,
+     "ci": [
+      -0.035593509902970555,
+      0.04200794465798091
+     ],
+     "p": 0.8712182107900677,
+     "se": 0.019780657978297235,
+     "se_without_cuped": 0.02006730257195469,
+     "variance_reduction": 0.0283642860102572,
+     "n_t": 772,
+     "n_c": 728
+    },
+    "students_per_arm_for_1pt_score": 3824,
+    "students_per_arm_for_1pt_score_without_cuped": 5689
+   },
+   {
+    "seed": 4,
+    "exam_score": {
+     "treatment": 57.18668609257438,
+     "control": 55.722521723993935,
+     "diff": 1.2510593037623607,
+     "ci": [
+      -0.2650576733016705,
+      2.767176280826392
+     ],
+     "p": 0.10574002575323371,
+     "se": 0.7729182796396752,
+     "se_without_cuped": 0.957571627833427,
+     "variance_reduction": 0.34848470212376126,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "sessions": {
+     "treatment": 16.934404283801875,
+     "control": 16.363877822045154,
+     "diff": 0.4814091510845593,
+     "ci": [
+      -0.3573743879347695,
+      1.320192690103888
+     ],
+     "p": 0.2604279570027419,
+     "se": 0.4276128687803206,
+     "se_without_cuped": 0.5414253494563712,
+     "variance_reduction": 0.37623017454570407,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "d7_retention": {
+     "treatment": 0.8366800535475234,
+     "control": 0.8459495351925631,
+     "diff": -0.010545701593677848,
+     "ci": [
+      -0.046385063572987294,
+      0.0252936603856316
+     ],
+     "p": 0.563901843061974,
+     "se": 0.018270950344527095,
+     "se_without_cuped": 0.018880379833895792,
+     "variance_reduction": 0.06351501119082881,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "w3_retention": {
+     "treatment": 0.8192771084337349,
+     "control": 0.8286852589641435,
+     "diff": -0.010384527151623857,
+     "ci": [
+      -0.04831859587531724,
+      0.027549541572069527
+     ],
+     "p": 0.5913626067324953,
+     "se": 0.019338834391544452,
+     "se_without_cuped": 0.019678904381064476,
+     "variance_reduction": 0.03426325147428089,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "students_per_arm_for_1pt_score": 3509,
+    "students_per_arm_for_1pt_score_without_cuped": 5383
+   },
+   {
+    "seed": 5,
+    "exam_score": {
+     "treatment": 58.8523870882393,
+     "control": 55.34096161506401,
+     "diff": 3.0480457044396445,
+     "ci": [
+      1.5089073674338562,
+      4.587184041445433
+     ],
+     "p": 0.0001069780468396786,
+     "se": 0.7846545969491786,
+     "se_without_cuped": 0.9618269231361659,
+     "variance_reduction": 0.3344768179153931,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "sessions": {
+     "treatment": 16.88755020080321,
+     "control": 16.07569721115538,
+     "diff": 0.9042317307981484,
+     "ci": [
+      0.06250503429277465,
+      1.7459584273035222
+     ],
+     "p": 0.03526524947834919,
+     "se": 0.42911329404778764,
+     "se_without_cuped": 0.5377020094641042,
+     "variance_reduction": 0.36311558781105113,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "d7_retention": {
+     "treatment": 0.8634538152610441,
+     "control": 0.8286852589641435,
+     "diff": 0.03608665939380673,
+     "ci": [
+      0.0007012022944793278,
+      0.07147211649313413
+     ],
+     "p": 0.04563523693397897,
+     "se": 0.018039549084424355,
+     "se_without_cuped": 0.01862335215952924,
+     "variance_reduction": 0.061713118938079514,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "w3_retention": {
+     "treatment": 0.821954484605087,
+     "control": 0.798140770252324,
+     "diff": 0.02485700260460888,
+     "ci": [
+      -0.014227794761829247,
+      0.06394179997104701
+     ],
+     "p": 0.212409760679527,
+     "se": 0.019925477253762598,
+     "se_without_cuped": 0.020258778993445695,
+     "variance_reduction": 0.03263374996528201,
+     "n_t": 747,
+     "n_c": 753
+    },
+    "students_per_arm_for_1pt_score": 3648,
+    "students_per_arm_for_1pt_score_without_cuped": 5473
+   }
+  ],
+  "pooled": {
+   "exam_score": {
+    "diff": 1.9388906550084215,
+    "ci": [
+     1.2520902290255047,
+     2.6256910809913383
+    ],
+    "control": 55.4203210812858,
+    "variance_reduction": 0.33486066560730343,
+    "seeds_significant": 4
+   },
+   "sessions": {
+    "diff": 0.5872231731747614,
+    "ci": [
+     0.21318230124045734,
+     0.9612640451090654
+    ],
+    "control": 16.151203895211648,
+    "variance_reduction": 0.3615824061470298,
+    "seeds_significant": 2
+   },
+   "d7_retention": {
+    "diff": -0.0013416288158784111,
+    "ci": [
+     -0.017069387389832345,
+     0.014386129758075523
+    ],
+    "control": 0.8492536270371518,
+    "variance_reduction": 0.0591118813635507,
+    "seeds_significant": 1
+   },
+   "w3_retention": {
+    "diff": 0.010699273335012558,
+    "ci": [
+     -0.006584511503677552,
+     0.02798305817370267
+    ],
+    "control": 0.8106348535300951,
+    "variance_reduction": 0.029430098743311817,
+    "seeds_significant": 0
+   }
+  },
+  "students_per_arm_for_1pt_score": 3644.4,
+  "students_per_arm_for_1pt_score_without_cuped": 5479.8
+ },
+ "routing": {
+  "policy": {
+   "derivatives": "mid-b",
+   "fractions": "tuned-small",
+   "linear_equations": "tuned-small",
+   "linear_graphs": "mid-b",
+   "percentages": "tuned-small",
+   "probability": "tuned-small",
+   "quadratic_factoring": "mid-b",
+   "quadratic_formula": "mid-b",
+   "simultaneous": "mid-b",
+   "statistics": "tuned-small"
+  },
+  "escalate": "frontier-a",
+  "routed_cost_per_help": 0.0014212025000000029,
+  "single_model_cost_per_help": {
+   "frontier-a": 0.012311827500000035,
+   "frontier-b": 0.01029514000000003,
+   "mid-a": 0.0033333975000000094,
+   "mid-b": 0.0025153075000000076,
+   "small-a": 0.0012412124999999971,
+   "tuned-small": 0.0010709625
+  },
+  "first_pass": {
+   "frontier-a": 0.97475,
+   "frontier-b": 0.9715,
+   "mid-a": 0.91725,
+   "mid-b": 0.90625,
+   "small-a": 0.79375,
+   "tuned-small": 0.80725
+  },
+  "uncaught": {
+   "frontier-a": 0,
+   "frontier-b": 0,
+   "mid-a": 0,
+   "mid-b": 0,
+   "small-a": 0,
+   "tuned-small": 0
+  },
+  "table": [
+   {
+    "topic": "derivatives",
+    "model": "mid-b",
+    "first_pass": 0.905,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "fractions",
+    "model": "tuned-small",
+    "first_pass": 0.9725,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "linear_equations",
+    "model": "tuned-small",
+    "first_pass": 0.955,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "linear_graphs",
+    "model": "mid-b",
+    "first_pass": 0.9125,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "percentages",
+    "model": "tuned-small",
+    "first_pass": 0.9525,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "probability",
+    "model": "tuned-small",
+    "first_pass": 0.945,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "quadratic_factoring",
+    "model": "mid-b",
+    "first_pass": 0.93,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "quadratic_formula",
+    "model": "mid-b",
+    "first_pass": 0.9,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "simultaneous",
+    "model": "mid-b",
+    "first_pass": 0.895,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "statistics",
+    "model": "tuned-small",
+    "first_pass": 0.95,
+    "cost_per_call": 0.00029999999999999824
+   }
+  ]
+ },
+ "run_at": "2026-12-04T19:48:09+00:00"
+}

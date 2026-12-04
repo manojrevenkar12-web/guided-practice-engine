@@ -1,0 +1,68 @@
+# The simulated students. The engine never reads this file: it sees only answers, like the real service.
+students: 1500
+pre_days: 14              # days before the experiment starts; everyone is on today's generic quiz
+exam_day: [21, 42]        # exam falls uniformly in this range of days after the start
+courses:
+  foundation:
+    topics: [fractions, percentages, linear_equations, probability, statistics, linear_graphs]
+    weights: [0.12, 0.18, 0.22, 0.16, 0.14, 0.18]
+  higher:
+    topics: [fractions, percentages, linear_equations, linear_graphs, simultaneous, quadratic_factoring, probability]
+    weights: [0.08, 0.10, 0.18, 0.18, 0.16, 0.20, 0.10]
+  advanced:
+    topics: [linear_equations, linear_graphs, simultaneous, quadratic_factoring, quadratic_formula, derivatives]
+    weights: [0.10, 0.16, 0.16, 0.20, 0.18, 0.20]
+course_share: [0.45, 0.4, 0.15]
+prereqs:
+  percentages: [fractions]
+  linear_equations: [fractions]
+  probability: [fractions]
+  statistics: [percentages]
+  linear_graphs: [linear_equations]
+  simultaneous: [linear_equations]
+  quadratic_factoring: [linear_equations]
+  quadratic_formula: [quadratic_factoring]
+  derivatives: [linear_graphs]
+topic_offset:             # how hard a topic is to begin with (logit shift on starting skill)
+  fractions: 0.6
+  percentages: 0.4
+  linear_equations: 0.2
+  probability: 0.0
+  statistics: 0.5
+  linear_graphs: -0.3
+  simultaneous: -0.5
+  quadratic_factoring: -0.7
+  quadratic_formula: -1.0
+  derivatives: -1.2
+answer:
+  slope: 6.0              # P(correct) = guess + (1 - guess) * sigmoid(slope * (skill - difficulty))
+  guess: 0.1
+learning:
+  rate: 0.055             # gain per attempt at a well-fitted difficulty
+  fit_offset: 0.1         # best difficulty sits a little above current skill
+  fit_width: 0.25
+  help_rate: 0.045        # extra gain from a correct worked solution after a wrong answer
+  wrong_help_harm: 0.03   # skill lost to a wrong worked solution
+  copied_gain_share: 0.3  # an answer copied from a leaked hint teaches this share of a real attempt
+  forget_per_day: 0.008
+  prereq_ready: 0.5       # below this prerequisite skill, learning on the dependent topic is scaled down
+engagement:
+  base_open: [2, 3]       # Beta prior on daily open chance
+  items: [4, 10]
+  ask_first: 0.25         # chance a student taps help before trying
+  productive: [0.5, 0.9]
+  gain_productive: 0.04
+  loss_frustrated: 0.06
+  loss_bored: 0.02
+  loss_wrong_help: 0.10
+  urgency: 0.8
+  churn_base: 0.008
+  churn_low_motivation: 0.03
+exam:
+  difficulty: 0.6
+designs: [status_quo, guided, guided_no_check, weakest_first]
+ab:
+  experiment: practice-v1
+  arms: [[status_quo, 0.5], [guided, 0.5]]
+dev_seeds: [1, 2, 3, 4, 5]
+heldout_seeds: [101, 102, 103]

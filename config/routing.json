@@ -1,0 +1,564 @@
+{
+ "escalate": "frontier-a",
+ "n_per_cell": 400,
+ "policy": {
+  "derivatives": "mid-b",
+  "fractions": "tuned-small",
+  "linear_equations": "tuned-small",
+  "linear_graphs": "mid-b",
+  "percentages": "tuned-small",
+  "probability": "tuned-small",
+  "quadratic_factoring": "mid-b",
+  "quadratic_formula": "mid-b",
+  "simultaneous": "mid-b",
+  "statistics": "tuned-small"
+ },
+ "rule": {
+  "min_first_pass": 0.85,
+  "max_uncaught": 0.002,
+  "retries": 2
+ },
+ "seed": 7,
+ "stats": [
+  {
+   "model": "frontier-a",
+   "topic": "fractions",
+   "n": 400,
+   "first_pass": 0.9725,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2596.011080761866
+  },
+  {
+   "model": "frontier-a",
+   "topic": "percentages",
+   "n": 400,
+   "first_pass": 0.965,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2613.986112897145
+  },
+  {
+   "model": "frontier-a",
+   "topic": "linear_equations",
+   "n": 400,
+   "first_pass": 0.975,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2598.816093312087
+  },
+  {
+   "model": "frontier-a",
+   "topic": "probability",
+   "n": 400,
+   "first_pass": 0.975,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2595.956000730703
+  },
+  {
+   "model": "frontier-a",
+   "topic": "statistics",
+   "n": 400,
+   "first_pass": 0.9725,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2598.2590273241162
+  },
+  {
+   "model": "frontier-a",
+   "topic": "linear_graphs",
+   "n": 400,
+   "first_pass": 0.955,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2611.140120020696
+  },
+  {
+   "model": "frontier-a",
+   "topic": "simultaneous",
+   "n": 400,
+   "first_pass": 0.995,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2581.404044908503
+  },
+  {
+   "model": "frontier-a",
+   "topic": "quadratic_factoring",
+   "n": 400,
+   "first_pass": 0.9775,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2603.1458055780517
+  },
+  {
+   "model": "frontier-a",
+   "topic": "quadratic_formula",
+   "n": 400,
+   "first_pass": 0.9825,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2601.99248364868
+  },
+  {
+   "model": "frontier-a",
+   "topic": "derivatives",
+   "n": 400,
+   "first_pass": 0.9775,
+   "uncaught": 0,
+   "cost_per_call": 0.012000000000000033,
+   "latency_ms": 2609.954033059896
+  },
+  {
+   "model": "frontier-b",
+   "topic": "fractions",
+   "n": 400,
+   "first_pass": 0.98,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2284.7620632600365
+  },
+  {
+   "model": "frontier-b",
+   "topic": "percentages",
+   "n": 400,
+   "first_pass": 0.9775,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2302.806389731701
+  },
+  {
+   "model": "frontier-b",
+   "topic": "linear_equations",
+   "n": 400,
+   "first_pass": 0.96,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2274.8941832391356
+  },
+  {
+   "model": "frontier-b",
+   "topic": "probability",
+   "n": 400,
+   "first_pass": 0.9775,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2314.391140454903
+  },
+  {
+   "model": "frontier-b",
+   "topic": "statistics",
+   "n": 400,
+   "first_pass": 0.97,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2299.9349858209725
+  },
+  {
+   "model": "frontier-b",
+   "topic": "linear_graphs",
+   "n": 400,
+   "first_pass": 0.97,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2288.6236554593033
+  },
+  {
+   "model": "frontier-b",
+   "topic": "simultaneous",
+   "n": 400,
+   "first_pass": 0.9675,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2325.5561493436494
+  },
+  {
+   "model": "frontier-b",
+   "topic": "quadratic_factoring",
+   "n": 400,
+   "first_pass": 0.9675,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2290.526562013943
+  },
+  {
+   "model": "frontier-b",
+   "topic": "quadratic_formula",
+   "n": 400,
+   "first_pass": 0.97,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2298.2527552729175
+  },
+  {
+   "model": "frontier-b",
+   "topic": "derivatives",
+   "n": 400,
+   "first_pass": 0.975,
+   "uncaught": 0,
+   "cost_per_call": 0.01000000000000003,
+   "latency_ms": 2305.3432137224872
+  },
+  {
+   "model": "mid-a",
+   "topic": "fractions",
+   "n": 400,
+   "first_pass": 0.905,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1285.9002917043424
+  },
+  {
+   "model": "mid-a",
+   "topic": "percentages",
+   "n": 400,
+   "first_pass": 0.91,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1296.191591360946
+  },
+  {
+   "model": "mid-a",
+   "topic": "linear_equations",
+   "n": 400,
+   "first_pass": 0.9,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1289.1315026426205
+  },
+  {
+   "model": "mid-a",
+   "topic": "probability",
+   "n": 400,
+   "first_pass": 0.915,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1299.404353281985
+  },
+  {
+   "model": "mid-a",
+   "topic": "statistics",
+   "n": 400,
+   "first_pass": 0.915,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1291.2728175697366
+  },
+  {
+   "model": "mid-a",
+   "topic": "linear_graphs",
+   "n": 400,
+   "first_pass": 0.935,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1297.7193701693334
+  },
+  {
+   "model": "mid-a",
+   "topic": "simultaneous",
+   "n": 400,
+   "first_pass": 0.92,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1288.5067028496849
+  },
+  {
+   "model": "mid-a",
+   "topic": "quadratic_factoring",
+   "n": 400,
+   "first_pass": 0.9025,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1294.1072914654155
+  },
+  {
+   "model": "mid-a",
+   "topic": "quadratic_formula",
+   "n": 400,
+   "first_pass": 0.915,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1300.2196092939246
+  },
+  {
+   "model": "mid-a",
+   "topic": "derivatives",
+   "n": 400,
+   "first_pass": 0.955,
+   "uncaught": 0,
+   "cost_per_call": 0.0030000000000000083,
+   "latency_ms": 1291.445229591624
+  },
+  {
+   "model": "mid-b",
+   "topic": "fractions",
+   "n": 400,
+   "first_pass": 0.9125,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1089.0576083031235
+  },
+  {
+   "model": "mid-b",
+   "topic": "percentages",
+   "n": 400,
+   "first_pass": 0.9175,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1103.86566715395
+  },
+  {
+   "model": "mid-b",
+   "topic": "linear_equations",
+   "n": 400,
+   "first_pass": 0.8625,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1094.5134506068202
+  },
+  {
+   "model": "mid-b",
+   "topic": "probability",
+   "n": 400,
+   "first_pass": 0.91,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1104.589258612531
+  },
+  {
+   "model": "mid-b",
+   "topic": "statistics",
+   "n": 400,
+   "first_pass": 0.9175,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1103.1152514432126
+  },
+  {
+   "model": "mid-b",
+   "topic": "linear_graphs",
+   "n": 400,
+   "first_pass": 0.9125,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1095.723179885568
+  },
+  {
+   "model": "mid-b",
+   "topic": "simultaneous",
+   "n": 400,
+   "first_pass": 0.895,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1095.8567145783395
+  },
+  {
+   "model": "mid-b",
+   "topic": "quadratic_factoring",
+   "n": 400,
+   "first_pass": 0.93,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1100.650974913294
+  },
+  {
+   "model": "mid-b",
+   "topic": "quadratic_formula",
+   "n": 400,
+   "first_pass": 0.9,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1097.5698258065988
+  },
+  {
+   "model": "mid-b",
+   "topic": "derivatives",
+   "n": 400,
+   "first_pass": 0.905,
+   "uncaught": 0,
+   "cost_per_call": 0.0022000000000000066,
+   "latency_ms": 1104.098227087692
+  },
+  {
+   "model": "small-a",
+   "topic": "fractions",
+   "n": 400,
+   "first_pass": 0.82,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 602.128834146591
+  },
+  {
+   "model": "small-a",
+   "topic": "percentages",
+   "n": 400,
+   "first_pass": 0.77,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 603.4827242141656
+  },
+  {
+   "model": "small-a",
+   "topic": "linear_equations",
+   "n": 400,
+   "first_pass": 0.7625,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 598.5350679646845
+  },
+  {
+   "model": "small-a",
+   "topic": "probability",
+   "n": 400,
+   "first_pass": 0.765,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 596.5392474759168
+  },
+  {
+   "model": "small-a",
+   "topic": "statistics",
+   "n": 400,
+   "first_pass": 0.8275,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 601.9531789120123
+  },
+  {
+   "model": "small-a",
+   "topic": "linear_graphs",
+   "n": 400,
+   "first_pass": 0.7775,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 600.7404397459187
+  },
+  {
+   "model": "small-a",
+   "topic": "simultaneous",
+   "n": 400,
+   "first_pass": 0.8275,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 600.3428783852255
+  },
+  {
+   "model": "small-a",
+   "topic": "quadratic_factoring",
+   "n": 400,
+   "first_pass": 0.8075,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 601.3309014557035
+  },
+  {
+   "model": "small-a",
+   "topic": "quadratic_formula",
+   "n": 400,
+   "first_pass": 0.7875,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 600.2637128665078
+  },
+  {
+   "model": "small-a",
+   "topic": "derivatives",
+   "n": 400,
+   "first_pass": 0.7925,
+   "uncaught": 0,
+   "cost_per_call": 0.0005999999999999965,
+   "latency_ms": 604.1605214185845
+  },
+  {
+   "model": "tuned-small",
+   "topic": "fractions",
+   "n": 400,
+   "first_pass": 0.9725,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 349.9949440373189
+  },
+  {
+   "model": "tuned-small",
+   "topic": "percentages",
+   "n": 400,
+   "first_pass": 0.9525,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 344.93858678570484
+  },
+  {
+   "model": "tuned-small",
+   "topic": "linear_equations",
+   "n": 400,
+   "first_pass": 0.955,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 350.33351551188235
+  },
+  {
+   "model": "tuned-small",
+   "topic": "probability",
+   "n": 400,
+   "first_pass": 0.945,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 350.3895816636866
+  },
+  {
+   "model": "tuned-small",
+   "topic": "statistics",
+   "n": 400,
+   "first_pass": 0.95,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 350.1811110229397
+  },
+  {
+   "model": "tuned-small",
+   "topic": "linear_graphs",
+   "n": 400,
+   "first_pass": 0.7125,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 348.22574562809814
+  },
+  {
+   "model": "tuned-small",
+   "topic": "simultaneous",
+   "n": 400,
+   "first_pass": 0.635,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 351.8312611365696
+  },
+  {
+   "model": "tuned-small",
+   "topic": "quadratic_factoring",
+   "n": 400,
+   "first_pass": 0.665,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 352.39270508279117
+  },
+  {
+   "model": "tuned-small",
+   "topic": "quadratic_formula",
+   "n": 400,
+   "first_pass": 0.6425,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 352.3854084597488
+  },
+  {
+   "model": "tuned-small",
+   "topic": "derivatives",
+   "n": 400,
+   "first_pass": 0.6425,
+   "uncaught": 0,
+   "cost_per_call": 0.00029999999999999824,
+   "latency_ms": 352.17648092213466
+  }
+ ]
+}

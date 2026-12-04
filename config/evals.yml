@@ -1,0 +1,58 @@
+# Pre-registered after the dev run (seeds 1-5) and before the held-out run (seeds 101-103).
+# Thresholds sit below what dev showed, so held-out passes only if the effect is real. Dev values are noted beside each.
+checks:
+  - id: ab_exam_lift
+    owner: Learning outcomes
+    claim: In the A/B test, guided practice raises exam scores, with the 95% interval above zero
+    metric: ab.pooled.exam_score.ci.0
+    op: gt
+    value: 0.0                     # dev +1.25 (lift +1.94 points)
+  - id: designs_exam
+    owner: Learning outcomes
+    claim: On the same students, guided practice beats the generic quiz on exam score
+    metric: summary.guided.exam_score
+    compare: summary.status_quo.exam_score
+    op: gt                         # dev 57.28 vs 55.65
+  - id: planner_beats_weakest
+    owner: Personalisation
+    claim: Planning for the exam beats drilling the weakest topic
+    metric: summary.guided.exam_score
+    compare: summary.weakest_first.exam_score
+    op: gt                         # dev 57.28 vs 55.86
+  - id: checker_matters
+    owner: AI quality
+    claim: Without the step checker, routing to cheaper models makes scores worse than with it
+    metric: summary.guided_no_check.exam_score
+    compare: summary.guided.exam_score
+    op: lt                         # dev 54.80 vs 57.28
+  - id: wrong_solutions
+    owner: AI quality
+    claim: Students see fewer than 0.5 wrong worked solutions per 1,000 help requests
+    metric: summary.guided.wrong_solutions_per_1k_help
+    op: lt
+    value: 0.5                     # dev 0.03 (status quo 86.8)
+  - id: answer_leaks
+    owner: AI quality
+    claim: Help never gives the answer away before the student has tried (fewer than 0.5 per 1,000)
+    metric: summary.guided.leaks_per_1k_help
+    op: lt
+    value: 0.5                     # dev 0.00 (status quo 47.1)
+  - id: cost_cut
+    owner: AI platform
+    claim: Help costs less than 60% of today's single mid-size model
+    metric: summary.guided.cost_per_1k_help_usd
+    ratio_to: summary.status_quo.cost_per_1k_help_usd
+    op: lt
+    value: 0.60                    # dev 0.456
+  - id: latency_cut
+    owner: AI platform
+    claim: Help arrives faster than today's single mid-size model
+    metric: summary.guided.latency_ms_per_help
+    compare: summary.status_quo.latency_ms_per_help
+    op: lt                         # dev 772 ms vs 1,239 ms
+  - id: ab_sessions
+    owner: Growth
+    claim: In the A/B test, students in guided practice come back for more sessions (interval above zero)
+    metric: ab.pooled.sessions.ci.0
+    op: gt
+    value: 0.0                     # dev +0.21 (lift +0.59 sessions)

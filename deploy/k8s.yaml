@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: guided-practice-engine}
+spec:
+  replicas: 3
+  selector: {matchLabels: {app: guided-practice-engine}}
+  template:
+    metadata: {labels: {app: guided-practice-engine}}
+    spec:
+      containers:
+        - name: engine
+          image: guided-practice-engine:latest
+          ports: [{containerPort: 8080}]
+          env:
+            - name: DATABASE_URL
+              valueFrom: {secretKeyRef: {name: guided-practice-db, key: url}}
+          readinessProbe: {httpGet: {path: /healthz, port: 8080}, periodSeconds: 5}
+          resources: {requests: {cpu: 250m, memory: 128Mi}, limits: {memory: 512Mi}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: guided-practice-engine}
+spec:
+  selector: {app: guided-practice-engine}
+  ports: [{port: 80, targetPort: 8080}]

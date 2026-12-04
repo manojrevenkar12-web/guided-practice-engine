@@ -1,0 +1,27 @@
+{
+  "mastery": {"init": 0.3, "learn": 0.12, "forget_per_day": 0.015, "slip_base": 0.06, "slip_per_difficulty": 0.14,
+              "guess_base": 0.3, "guess_per_difficulty": 0.25, "prereq_pull": 0.5},
+  "routing_rule": {"min_first_pass": 0.85, "max_uncaught": 0.002, "retries": 2},
+  "escalate_model": "frontier-a",
+  "experiment": {"id": "practice-v1", "arms": [{"name": "status_quo", "weight": 0.5}, {"name": "guided", "weight": 0.5}]},
+  "designs": {
+    "status_quo": {
+      "planner": {"mode": "uniform", "target_success": 0.7, "fixed_difficulty": 0.5},
+      "route": false, "fixed_model": "mid-a", "verify": false, "guard": false, "max_retries": 0
+    },
+    "guided": {
+      "planner": {"mode": "exam", "target_success": 0.75, "fixed_difficulty": 0.5, "diminish": 0.55, "review_after_days": 6,
+                  "review_weight": 0.35, "prereq_gate": 0.45, "exam_urgency": 1.5},
+      "route": true, "fixed_model": "mid-a", "escalate_model": "frontier-a", "verify": true, "guard": true, "max_retries": 2
+    },
+    "guided_no_check": {
+      "planner": {"mode": "exam", "target_success": 0.75, "fixed_difficulty": 0.5, "diminish": 0.55, "review_after_days": 6,
+                  "review_weight": 0.35, "prereq_gate": 0.45, "exam_urgency": 1.5},
+      "route": true, "fixed_model": "mid-a", "verify": false, "guard": true, "max_retries": 0
+    },
+    "weakest_first": {
+      "planner": {"mode": "weakest", "target_success": 0.75, "fixed_difficulty": 0.5, "diminish": 0.55},
+      "route": true, "fixed_model": "mid-a", "escalate_model": "frontier-a", "verify": true, "guard": true, "max_retries": 2
+    }
+  }
+}
