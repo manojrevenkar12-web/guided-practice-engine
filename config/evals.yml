@@ -6,7 +6,7 @@ checks:
     claim: In the A/B test, guided practice raises exam scores, with the 95% interval above zero
     metric: ab.pooled.exam_score.ci.0
     op: gt
-    value: 0.0                     # dev +1.25 (lift +1.94 points)
+    value: 0.0                     # dev +1.05 (lift +1.71 points)
   - id: designs_exam
     owner: Learning outcomes
     claim: On the same students, guided practice beats the generic quiz on exam score

@@ -33,13 +33,19 @@ def analyse_ab(rows: list[dict], cfg: dict) -> dict:
     def arr(rs, k):
         return np.array([float(r[k]) for r in rs])
 
+    # CUPED covariate for exam score: accuracy in the pre-period, the only skill signal a real service has before the split
+    seen = [r["acc_pre"] for r in rows if r["answered_pre"]]
+    fill = float(np.mean(seen)) if seen else 0.0
+    for r in rows:
+        r["acc_pre_filled"] = r["acc_pre"] if r["answered_pre"] else fill
+
     out = {
-        "exam_score": abm.compare(arr(t, "score"), arr(c, "score"), arr(t, "start"), arr(c, "start")),
+        "exam_score": abm.compare(arr(t, "score"), arr(c, "score"), arr(t, "acc_pre_filled"), arr(c, "acc_pre_filled")),
         "sessions": abm.compare(arr(t, "sessions"), arr(c, "sessions"), arr(t, "sessions_pre"), arr(c, "sessions_pre")),
         "d7_retention": abm.compare(arr(t, "d7"), arr(c, "d7"), arr(t, "sessions_pre"), arr(c, "sessions_pre")),
         "w3_retention": abm.compare(arr(t, "w3"), arr(c, "w3"), arr(t, "sessions_pre"), arr(c, "sessions_pre")),
     }
-    sd = float(np.std(abm.cuped(arr(t + c, "score"), arr(t + c, "start"))))
+    sd = float(np.std(abm.cuped(arr(t + c, "score"), arr(t + c, "acc_pre_filled"))))
     out["students_per_arm_for_1pt_score"] = abm.sample_size(sd, 1.0)
     sd_raw = float(np.std(arr(t + c, "score")))
     out["students_per_arm_for_1pt_score_without_cuped"] = abm.sample_size(sd_raw, 1.0)
