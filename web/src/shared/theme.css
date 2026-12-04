@@ -1,0 +1,60 @@
+:root {
+  --paper: #fbfcfe;
+  --grid: #e6ecf5;
+  --card: #ffffff;
+  --ink: #141b2d;
+  --ink-2: #4b5568;
+  --ink-3: #7b8496;
+  --rule: #dfe5ee;
+  --pen: #2b50c8;
+  --pen-soft: #e4eafb;
+  --mark: #ffe45c;
+  --wrong: #c93c33;
+  --wrong-soft: #fbe5e3;
+  --right: #1e8a5a;
+  --right-soft: #dff2e8;
+  --muted-bar: #c3cad6;
+
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-body: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --step--1: 0.8125rem;
+  --step-0: 0.9375rem;
+  --step-1: 1.125rem;
+  --step-2: 1.5rem;
+  --step-3: 2.5rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+  --space-7: 64px;
+  --radius-s: 4px;
+  --radius-m: 10px;
+  --radius-l: 18px;
+  --dur-quick: 160ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --grid-size: 24px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.5;
+}
+h1, h2, h3 { margin: 0; font-family: var(--font-display); line-height: 1.15; }
+p { margin: 0; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--pen); outline-offset: 2px; border-radius: var(--radius-s); }
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0ms !important; animation-duration: 0ms !important; }
+}

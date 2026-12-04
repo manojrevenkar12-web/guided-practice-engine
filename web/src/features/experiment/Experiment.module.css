@@ -1,0 +1,10 @@
+.plot { display: flex; flex-direction: column; }
+.row { display: grid; grid-template-columns: minmax(150px, 1fr) 3fr minmax(220px, 1.2fr); gap: var(--space-4); align-items: center; padding: var(--space-3) 0; border-top: 1px solid var(--rule); }
+.label { color: var(--ink-2); }
+.track { position: relative; height: 22px; }
+.zero { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--ink); }
+.ci { position: absolute; top: 9px; height: 4px; border-radius: 2px; background: var(--muted-bar); transform-origin: center; }
+.clear { background: var(--pen); }
+.dot { position: absolute; top: 5px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--card); border: 2px solid var(--ink); }
+.value { font-variant-numeric: tabular-nums; font-weight: 700; }
+@media (max-width: 720px) { .row { grid-template-columns: 1fr; } }

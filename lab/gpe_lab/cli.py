@@ -46,8 +46,9 @@ def main(argv: list[str] | None = None) -> None:
         if p.exists():
             for r in c.evaluate(json.loads(p.read_text()), contract()):
                 print(f"{'PASS' if r['passed'] else 'FAIL'} {r['id']}: {r['claim']} ({r['value']} vs {r['against']})")
+                # a failed claim is a result, not a broken build: the lock already guarantees it cannot be edited away
                 if not r["passed"]:
-                    problems.append(f"contract {r['id']} failed")
+                    print(f"  claim {r['id']} did not hold on the held-out terms; the README reports it")
         for x in problems:
             print("PROBLEM", x)
         sys.exit(1 if problems else 0)

@@ -1,0 +1,356 @@
+{
+ "seeds": [
+  101,
+  102,
+  103
+ ],
+ "students_per_seed": 1500,
+ "designs": [
+  "status_quo",
+  "guided",
+  "guided_no_check",
+  "weakest_first"
+ ],
+ "names": {
+  "status_quo": "Generic quiz (today)",
+  "guided": "Guided practice",
+  "guided_no_check": "Guided, no step checker",
+  "weakest_first": "Weakest topic first"
+ },
+ "summary": {
+  "status_quo": {
+   "students": 1500,
+   "exam_score": 56.12997885329863,
+   "gain": 17.95713056745668,
+   "d7_retention": 0.8531111111111112,
+   "w3_retention": 0.8191111111111111,
+   "sessions_per_student": 16.50311111111111,
+   "churned": 0.23466666666666666,
+   "accuracy": 0.7273094815960351,
+   "help_per_session": 3.111141013396998,
+   "wrong_solutions_per_1k_help": 86.67046985907508,
+   "wrong_reason_per_1k_help": 8.319717670906908,
+   "leaks_per_1k_help": 47.165105430368186,
+   "leaks_blocked": 0,
+   "cost_per_1k_help_usd": 3.0000000000000018,
+   "cost_per_student_usd": 0.1540420000000001,
+   "calls_per_help": 1.0,
+   "fallback_share": 0.0,
+   "latency_ms_per_help": 1238.6160989144253,
+   "help_used": 77021,
+   "sessions": 24754.666666666668,
+   "label": "Generic quiz: random course topic, fixed difficulty, one mid model, unchecked",
+   "by_course": {
+    "foundation": 59.03357365479074,
+    "higher": 54.71308786542389,
+    "advanced": 51.169164140415845
+   }
+  },
+  "guided": {
+   "students": 1500,
+   "exam_score": 57.84185860075031,
+   "gain": 19.669010314908355,
+   "d7_retention": 0.8495555555555555,
+   "w3_retention": 0.8186666666666667,
+   "sessions_per_student": 16.955555555555556,
+   "churned": 0.23777777777777778,
+   "accuracy": 0.6995092508625093,
+   "help_per_session": 3.597324282410547,
+   "wrong_solutions_per_1k_help": 0.040286576860173784,
+   "wrong_reason_per_1k_help": 12.120413622878063,
+   "leaks_per_1k_help": 0.0,
+   "leaks_blocked": 2700.3333333333335,
+   "cost_per_1k_help_usd": 1.376014137134955,
+   "cost_per_student_usd": 0.08394659999999995,
+   "calls_per_help": 1.0962193279385657,
+   "fallback_share": 0.00028792359184178027,
+   "latency_ms_per_help": 775.8984402215327,
+   "help_used": 91493.66666666667,
+   "sessions": 25433.333333333332,
+   "label": "Guided practice: exam planner, mastery tracing, routed models, checked steps, Socratic guard",
+   "by_course": {
+    "foundation": 62.31662264010734,
+    "higher": 55.36341844137125,
+    "advanced": 50.84763978900471
+   }
+  },
+  "guided_no_check": {
+   "students": 1500,
+   "exam_score": 55.24451421948659,
+   "gain": 17.07166593364464,
+   "d7_retention": 0.8486666666666667,
+   "w3_retention": 0.8124444444444444,
+   "sessions_per_student": 16.21511111111111,
+   "churned": 0.24155555555555555,
+   "accuracy": 0.6987102348242347,
+   "help_per_session": 3.5922387071962527,
+   "wrong_solutions_per_1k_help": 63.894797490507116,
+   "wrong_reason_per_1k_help": 11.084651648491583,
+   "leaks_per_1k_help": 0.0,
+   "leaks_blocked": 2586.3333333333335,
+   "cost_per_1k_help_usd": 1.1497736092313238,
+   "cost_per_student_usd": 0.06698617777777775,
+   "calls_per_help": 1.0,
+   "fallback_share": 0.0,
+   "latency_ms_per_help": 685.3654834047752,
+   "help_used": 87375.66666666667,
+   "sessions": 24322.666666666668,
+   "label": "Guided practice without the step checker",
+   "by_course": {
+    "foundation": 60.209373538071766,
+    "higher": 52.667968494332804,
+    "advanced": 47.08552691262385
+   }
+  },
+  "weakest_first": {
+   "students": 1500,
+   "exam_score": 56.35306398419193,
+   "gain": 18.18021569834998,
+   "d7_retention": 0.8484444444444444,
+   "w3_retention": 0.8162222222222222,
+   "sessions_per_student": 16.742444444444445,
+   "churned": 0.24155555555555555,
+   "accuracy": 0.7072604382634785,
+   "help_per_session": 3.5637005921106133,
+   "wrong_solutions_per_1k_help": 0.07432523476258676,
+   "wrong_reason_per_1k_help": 11.693516445364219,
+   "leaks_per_1k_help": 0.0,
+   "leaks_blocked": 2507.3333333333335,
+   "cost_per_1k_help_usd": 1.2633389332871539,
+   "cost_per_student_usd": 0.07539793333333329,
+   "calls_per_help": 1.0904795410586756,
+   "fallback_share": 0.00029937240714978156,
+   "latency_ms_per_help": 732.2710731213376,
+   "help_used": 89502.33333333333,
+   "sessions": 25113.666666666668,
+   "label": "Guided practice that drills the weakest topic, ignoring the exam",
+   "by_course": {
+    "foundation": 61.25130898066285,
+    "higher": 53.40189190585346,
+    "advanced": 49.296664647221775
+   }
+  }
+ },
+ "ab": {
+  "pooled": {
+   "exam_score": {
+    "diff": 1.2866380030529212,
+    "ci": [
+     0.4539894994264554,
+     2.119286506679387
+    ],
+    "control": 56.2452446229957,
+    "variance_reduction": 0.4036952825657925,
+    "seeds_significant": 2
+   },
+   "sessions": {
+    "diff": 0.36175182995694116,
+    "ci": [
+     -0.11707956932444485,
+     0.8405832292383272
+    ],
+    "control": 16.61294503346455,
+    "variance_reduction": 0.384774702439584,
+    "seeds_significant": 1
+   },
+   "d7_retention": {
+    "diff": -0.006312027657567686,
+    "ci": [
+     -0.026408902818624774,
+     0.013784847503489402
+    ],
+    "control": 0.8566563361584604,
+    "variance_reduction": 0.06635519336493197,
+    "seeds_significant": 0
+   },
+   "w3_retention": {
+    "diff": -0.00037485740767184055,
+    "ci": [
+     -0.02248863301767653,
+     0.02173891820233285
+    ],
+    "control": 0.8198683263489663,
+    "variance_reduction": 0.034836182984669874,
+    "seeds_significant": 0
+   }
+  },
+  "students_per_arm_for_1pt_score": 3141.6666666666665,
+  "students_per_arm_for_1pt_score_without_cuped": 5222
+ },
+ "routing": {
+  "policy": {
+   "derivatives": "mid-b",
+   "fractions": "tuned-small",
+   "linear_equations": "tuned-small",
+   "linear_graphs": "mid-b",
+   "percentages": "tuned-small",
+   "probability": "tuned-small",
+   "quadratic_factoring": "mid-b",
+   "quadratic_formula": "mid-b",
+   "simultaneous": "mid-b",
+   "statistics": "tuned-small"
+  },
+  "escalate": "frontier-a",
+  "routed_cost_per_help": 0.0014212025000000029,
+  "single_model_cost_per_help": {
+   "frontier-a": 0.012311827500000035,
+   "frontier-b": 0.01029514000000003,
+   "mid-a": 0.0033333975000000094,
+   "mid-b": 0.0025153075000000076,
+   "small-a": 0.0012412124999999971,
+   "tuned-small": 0.0010709625
+  },
+  "first_pass": {
+   "frontier-a": 0.97475,
+   "frontier-b": 0.9715,
+   "mid-a": 0.91725,
+   "mid-b": 0.90625,
+   "small-a": 0.79375,
+   "tuned-small": 0.80725
+  },
+  "uncaught": {
+   "frontier-a": 0,
+   "frontier-b": 0,
+   "mid-a": 0,
+   "mid-b": 0,
+   "small-a": 0,
+   "tuned-small": 0
+  },
+  "table": [
+   {
+    "topic": "derivatives",
+    "model": "mid-b",
+    "first_pass": 0.905,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "fractions",
+    "model": "tuned-small",
+    "first_pass": 0.9725,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "linear_equations",
+    "model": "tuned-small",
+    "first_pass": 0.955,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "linear_graphs",
+    "model": "mid-b",
+    "first_pass": 0.9125,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "percentages",
+    "model": "tuned-small",
+    "first_pass": 0.9525,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "probability",
+    "model": "tuned-small",
+    "first_pass": 0.945,
+    "cost_per_call": 0.00029999999999999824
+   },
+   {
+    "topic": "quadratic_factoring",
+    "model": "mid-b",
+    "first_pass": 0.93,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "quadratic_formula",
+    "model": "mid-b",
+    "first_pass": 0.9,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "simultaneous",
+    "model": "mid-b",
+    "first_pass": 0.895,
+    "cost_per_call": 0.0022000000000000066
+   },
+   {
+    "topic": "statistics",
+    "model": "tuned-small",
+    "first_pass": 0.95,
+    "cost_per_call": 0.00029999999999999824
+   }
+  ]
+ },
+ "contract": [
+  {
+   "id": "ab_exam_lift",
+   "owner": "Learning outcomes",
+   "claim": "In the A/B test, guided practice raises exam scores, with the 95% interval above zero",
+   "value": 0.4539894994264554,
+   "against": 0.0,
+   "passed": true
+  },
+  {
+   "id": "designs_exam",
+   "owner": "Learning outcomes",
+   "claim": "On the same students, guided practice beats the generic quiz on exam score",
+   "value": 57.84185860075031,
+   "against": 56.12997885329863,
+   "passed": true
+  },
+  {
+   "id": "planner_beats_weakest",
+   "owner": "Personalisation",
+   "claim": "Planning for the exam beats drilling the weakest topic",
+   "value": 57.84185860075031,
+   "against": 56.35306398419193,
+   "passed": true
+  },
+  {
+   "id": "checker_matters",
+   "owner": "AI quality",
+   "claim": "Without the step checker, routing to cheaper models makes scores worse than with it",
+   "value": 55.24451421948659,
+   "against": 57.84185860075031,
+   "passed": true
+  },
+  {
+   "id": "wrong_solutions",
+   "owner": "AI quality",
+   "claim": "Students see fewer than 0.5 wrong worked solutions per 1,000 help requests",
+   "value": 0.040286576860173784,
+   "against": 0.5,
+   "passed": true
+  },
+  {
+   "id": "answer_leaks",
+   "owner": "AI quality",
+   "claim": "Help never gives the answer away before the student has tried (fewer than 0.5 per 1,000)",
+   "value": 0.0,
+   "against": 0.5,
+   "passed": true
+  },
+  {
+   "id": "cost_cut",
+   "owner": "AI platform",
+   "claim": "Help costs less than 60% of today's single mid-size model",
+   "value": 0.45867137904498473,
+   "against": 0.6,
+   "passed": true
+  },
+  {
+   "id": "latency_cut",
+   "owner": "AI platform",
+   "claim": "Help arrives faster than today's single mid-size model",
+   "value": 775.8984402215327,
+   "against": 1238.6160989144253,
+   "passed": true
+  },
+  {
+   "id": "ab_sessions",
+   "owner": "Growth",
+   "claim": "In the A/B test, students in guided practice come back for more sessions (interval above zero)",
+   "value": -0.11707956932444485,
+   "against": 0.0,
+   "passed": false
+  }
+ ]
+}

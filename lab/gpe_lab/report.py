@@ -102,7 +102,8 @@ def write() -> None:
         f"| Time to a help reply | {n(sq['latency_ms_per_help'])} ms → {n(g['latency_ms_per_help'])} ms |",
         f"| Students needed per arm to detect +1 exam point | {n(h['ab']['students_per_arm_for_1pt_score'])} with CUPED, "
         f"{n(h['ab']['students_per_arm_for_1pt_score_without_cuped'])} without |",
-        f"| Eval contract | {sum(c['passed'] for c in checks)} of {len(checks)} pre-registered claims hold |",
+        f"| Eval contract | {sum(c['passed'] for c in checks)} of {len(checks)} pre-registered claims hold"
+        + ("; **did not hold: " + ", ".join(c["id"] for c in checks if not c["passed"]) + "**" if not all(c["passed"] for c in checks) else "") + " |",
         "",
         "### Every design on the same students",
         "",
@@ -110,7 +111,9 @@ def write() -> None:
         "",
         f"Retention barely moves: week-3 activity is {pct(sq['w3_retention'], 1)} on the generic quiz and {pct(g['w3_retention'], 1)} with "
         "guided practice, inside the noise. The gain is in what students learn per session and in what each answer costs, not in "
-        "bringing more students back. Without the checker, routing to cheaper models shows wrong solutions often enough to make "
+        f"bringing more students back: the A/B lift in sessions ({ab['sessions']['diff']:+.2f}, interval {ab['sessions']['ci'][0]:+.2f} to "
+        f"{ab['sessions']['ci'][1]:+.2f}) was a pre-registered claim and did not clear zero. "
+        "Without the checker, routing to cheaper models shows wrong solutions often enough to make "
         "scores worse than today's quiz.",
         "",
         "### The A/B test (students split by the same hash the service uses)",

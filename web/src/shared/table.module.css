@@ -1,0 +1,10 @@
+.wrap { display: flex; flex-direction: column; gap: var(--space-5); background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius-m); padding: var(--space-5); }
+.lede { color: var(--ink-2); max-width: 70ch; }
+.table { width: 100%; border-collapse: collapse; }
+.table th { text-align: left; font-weight: 700; font-size: var(--step--1); color: var(--ink-2); padding: var(--space-2) var(--space-3) var(--space-2) 0; border-bottom: 2px solid var(--ink); }
+.table td { padding: var(--space-3) var(--space-3) var(--space-3) 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.table .r { text-align: right; font-variant-numeric: tabular-nums; }
+.us { font-weight: 700; }
+.good { color: var(--right); font-weight: 700; }
+.bad { color: var(--wrong); font-weight: 700; }
+.muted { color: var(--ink-3); }

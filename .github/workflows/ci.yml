@@ -1,0 +1,57 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: service } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.24" }
+      - run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - run: go test ./...
+  postgres:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_PASSWORD: pg, POSTGRES_DB: gpe }
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    defaults: { run: { working-directory: pgstore } }
+    env: { DATABASE_URL: "postgres://postgres:pg@localhost:5432/gpe?sslmode=disable" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.24" }
+      - run: go get github.com/jackc/pgx/v5@v5.7.2 && go mod tidy
+      - run: go vet ./... && go test ./...
+      - run: go build ./cmd/gpe-pg
+  lab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with: { go-version: "1.24" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: pytest -q
+      - name: Reports are generated, not hand-edited
+        run: |
+          gpe-lab report
+          git diff --exit-code README.md web/public/data/report.json
+      - name: Held-out lock (and the claims, printed)
+        run: gpe-lab check
+  console:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: web } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm, cache-dependency-path: web/package-lock.json }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
